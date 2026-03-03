@@ -1,0 +1,41 @@
+body {background-color: rgb(4, 69, 109); 
+    font-family: Georgia, 'Times New Roman', Times, serif; }
+
+    body {text-align: center;}
+
+    header { border: 2px solid rgb(250, 168, 231);
+        background-color: white; }
+        
+        .colorbox {box-shadow: 5;}
+
+    .colorbox {background-color: rgb(255, 255, 255); 
+        color: rgb(87, 96, 99); 
+        padding: 20px; 
+        margin: 20px; 
+        border-radius: 10px; }
+
+    .boxy {border: 2px solid rgb(250, 168, 231); 
+        border-radius: 10px; 
+        padding: 20px; 
+        margin: 20px; } 
+
+p {line-height: 1.6;}
+
+        .paragraph_box p 
+        {background-color: rgb(224, 194, 209); 
+            color: rgb(28, 25, 27); 
+            padding: 20px; 
+            margin: 20px; 
+            border-radius: 10px; }
+
+            .square { position: relative; 
+               left: 20px; }
+
+               header h1  {color: rgb(41, 35, 35); 
+                text-align: center; 
+                padding: 20px; 
+                margin: 20px; }
+
+
+
+    
